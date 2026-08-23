@@ -57,7 +57,6 @@ The main features of the application are:
 
 The project is organized into different files and folders. Each file has a specific purpose.
 
-```text
 ai_resume_analyzer/
 │
 ├── app.py
@@ -85,7 +84,7 @@ ai_resume_analyzer/
 │
 └── tests/
     └── test_cases.csv
-```
+
 
 ### Description of Important Files
 
@@ -123,31 +122,25 @@ Make sure the terminal is opened inside the project folder.
 
 Open the VS Code terminal and run:
 
-```bash
 python -m venv venv
-```
+
 
 ### Step 5: Activate the Virtual Environment
 
 For Windows PowerShell:
 
-```powershell
 \venv\Scripts\Activate.ps1
-```
 
 After activation, the terminal should show:
 
-```text
 (venv)
-```
+
 
 ### Step 6: Install Required Libraries
 
 Run:
 
-```bash
 pip install -r requirements.txt
-```
 
 The required Python libraries will be installed.
 
@@ -156,17 +149,13 @@ The required Python libraries will be installed.
 
 After activating the virtual environment, run:
 
-```bash
 streamlit run app.py
-```
 
 After running the command, Streamlit will provide a local URL.
 
 Usually, it will be:
 
-```text
 http://localhost:8501
-```
 
 Open this URL in a web browser. The AI Resume Analyzer webpage will then appear.
 
@@ -229,7 +218,6 @@ For example, when a Data Analyst resume is uploaded, the application can detect 
 
 The application then displays the following workflow:
 
-```text
 Resume Text
      ↓
 Detected Skills
@@ -241,7 +229,6 @@ Top 3 Recommended Jobs
 Skill Gap Analysis
      ↓
 Learning Roadmap
-```
 
 The exact job match scores, missing skills, and learning roadmap may change depending on the uploaded resume and selected target job role.
 
