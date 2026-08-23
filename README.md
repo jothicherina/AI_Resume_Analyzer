@@ -57,11 +57,6 @@ The main features of the application are:
 
 The project is organized into different files and folders. Each file has a specific purpose.
 
-
-4. Project Structure
-
-The project is organized into different files and folders. Each file has a specific purpose.
-
 ```text
 ai_resume_analyzer/
 │
