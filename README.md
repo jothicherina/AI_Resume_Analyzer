@@ -45,8 +45,8 @@ The main features of the application are:
 
 ### Data Files
 
-* `skill_dictionary.csv`
-* `job_roles.csv`
+* skill_dictionary.csv
+* job_roles.csv
 
 ### Development Tool
 
@@ -89,16 +89,16 @@ ai_resume_analyzer/
 
 ### Description of Important Files
 
-* **`app.py`** – Main Streamlit application that connects all the modules and displays the user interface.
-* **`resume_parser.py`** – Extracts text from uploaded PDF and DOCX resumes.
-* **`text_cleaner.py`** – Cleans and processes the extracted resume text.
-* **`skill_extractor.py`** – Identifies skills from the resume.
-* **`job_matcher.py`** – Compares the detected skills with the required skills for different job roles and calculates match scores.
-* **`roadmap_generator.py`** – Generates a learning roadmap based on the missing skills.
-* **`skill_dictionary.csv`** – Contains the skills and their categories.
-* **`job_roles.csv`** – Contains the available job roles and their required skills.
-* **`test_cases.csv`** – Contains the test cases and testing results.
-* **`sample_resumes/`** – Contains sample resumes used for testing the application.
+* app.py – Main Streamlit application that connects all the modules and displays the user interface.
+* resume_parser.py – Extracts text from uploaded PDF and DOCX resumes.
+* text_cleaner.py – Cleans and processes the extracted resume text.
+* skill_extractor.py – Identifies skills from the resume.
+* job_matcher.py – Compares the detected skills with the required skills for different job roles and calculates match scores.
+* roadmap_generator.py – Generates a learning roadmap based on the missing skills.
+* skill_dictionary.csv – Contains the skills and their categories.
+* job_roles.csv – Contains the available job roles and their required skills.
+* test_cases.csv – Contains the test cases and testing results.
+* sample_resumes – Contains sample resumes used for testing the application.
 
 
 ## 5. Installation
@@ -109,7 +109,7 @@ Install Python on your computer if it is not already installed.
 
 ### Step 2: Open the Project
 
-Open the `ai_resume_analyzer` project folder in Visual Studio Code.
+Open the "ai_resume_analyzer" project folder in Visual Studio Code.
 
 ### Step 3: Open the Terminal
 
@@ -167,7 +167,7 @@ Open this URL in a web browser. The AI Resume Analyzer webpage will then appear.
 
 Click the **Browse files** button. Select a PDF or DOCX resume from your computer.
 
-For example, choose `data_analyst_resume.pdf` from the `sample_resumes` folder.
+For example, choose 'data_analyst_resume.pdf' from the "sample_resumes" folder.
 
 ### Step 2: View Extracted Resume Text
 
@@ -259,7 +259,7 @@ The application successfully handled different resumes and produced different sk
 
 Detailed test information is available in:
 
-`tests/test_cases.csv`
+tests/test_cases.csv
 
 
 ## 10. Conclusion
