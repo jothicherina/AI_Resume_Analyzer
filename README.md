@@ -13,20 +13,20 @@ This project helps students and job seekers understand their current skills, ide
 
 The main features of the application are:
 
-* Upload resumes in PDF and DOCX format
-* Extract text from the uploaded resume
-* Clean and process the extracted text
-* Detect skills from the resume
-* Categorize detected skills
-* Compare resume skills with different job roles
-* Calculate job match scores
-* Display the top 3 recommended job roles
-* Allow the user to select a target job role
-* Perform skill gap analysis
-* Identify missing skills
-* Generate a personalized learning roadmap
-* Display results through a simple Streamlit web interface
-* Handle resumes with different skill sets without crashing
+- 📄 Upload resumes in PDF and DOCX formats
+- 📝 Extract text from uploaded resumes
+- 🧹 Clean and preprocess the extracted resume text
+- 🔍 Detect relevant skills from resumes
+- 📂 Categorize detected skills into different categories
+- 💼 Compare resume skills with available job roles
+- 📊 Calculate job match scores for different job roles
+- 🏆 Display the top 3 recommended job roles
+- 🎯 Allow users to select a target job role
+- 🔎 Perform skill gap analysis
+- ⚠️ Identify missing or required skills
+- 🗺️ Generate a personalized learning roadmap
+- 🖥️ Display results through an interactive Streamlit web interface
+- 🛡️ Handle resumes with different skill sets without crashing
 
 
 ## 3. Technologies Used
