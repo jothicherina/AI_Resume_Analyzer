@@ -1,0 +1,13 @@
+Test Case ID,Test Description,Input,Expected Result,Actual Result,Status
+TC01,Upload PDF resume,Professional sample PDF resume,Resume text should be extracted,Resume text extracted successfully,Pass
+TC02,Upload DOCX resume,Professional Data Analyst DOCX resume,Resume text should be extracted,Resume text extracted successfully,Pass
+TC03,Detect skills,Professional Data Analyst resume,Relevant skills should be detected,Python SQL Excel Pandas NumPy Matplotlib Power BI Data Analysis Statistics detected,Pass
+TC04,Change resume,Professional AI ML resume,Different skills should be detected,Detected skills changed according to the uploaded resume,Pass
+TC05,Job matching,Professional Data Analyst resume,Job match scores should be generated,Job match scores generated successfully,Pass
+TC06,Top job recommendations,Professional Data Analyst resume,Top 3 suitable jobs should be displayed,Top 3 jobs displayed successfully,Pass
+TC07,Target job selection,Different target job roles,Skill gap should change according to selected role,Skill gap changed successfully,Pass
+TC08,Skill gap analysis,Few-skill resume,Missing skills should be identified,Missing skills identified successfully,Pass
+TC09,Learning roadmap,Resume with missing skills,Learning roadmap should be generated,Learning roadmap generated successfully,Pass
+TC10,Resume with few skills,Few-skill resume,Application should not crash,Application continued successfully without crashing,Pass
+TC11,Resume with no recognized skills,No-skill resume,Application should not crash,Application continued successfully without crashing,Pass
+TC12,Fresh application launch,streamlit run app.py,Application should open successfully,Application launched successfully,Pass
